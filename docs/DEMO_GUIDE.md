@@ -61,7 +61,7 @@ Record **only after** completing a manual privacy check. Hide browser extensions
 ## Publication checklist
 
 - [ ] Screenshots show **BETA 0.9.10**.
-- [ ] No real customer code, Veridra identifiers, usernames, private file paths, tokens or credentials appear.
+- [ ] No real customer code, private project identifiers, usernames, private file paths, tokens or credentials appear.
 - [ ] Actual observed UI, not a fabricated product mockup; any illustrative composite is clearly labeled.
 - [ ] No promises of automated refactoring, confirmed defects or measured time/token savings.
 - [ ] Link points to [v0.9.10 beta](https://github.com/RafaelAlbaWebify/repo-studio/releases/tag/v0.9.10).
